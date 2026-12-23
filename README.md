@@ -2,7 +2,7 @@
 
 **Name:** Adjei Degraft
 **Student ID:** 22475837
-**Repository:** https://github.com/Dhegraght/dcit201-assignment1-java-22475837
+**Repository:** https://github.com/Dhegrapht/dcit201-assignment1-java-22475837
 
 ## How to run each question
 
