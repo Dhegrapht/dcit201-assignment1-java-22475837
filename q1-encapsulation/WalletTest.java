@@ -1,5 +1,4 @@
 // ADJEI DEGRAFT - 22475837 - Question 1
-
 public class WalletTest {
         public static void main(String[] args) {
         MoMoWallet wallet1 = new MoMoWallet("Ama Mensah", "0241234567", "1234");
